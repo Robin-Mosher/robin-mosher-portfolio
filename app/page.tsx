@@ -3,7 +3,42 @@ import Image from "next/image";
 import Sidebar from "./ui/sidebar";
 import MobileMenu from "./ui/mobile-menu";
 import Link from "next/link";
-import { Masonry } from "./ui/masonry";
+// import { Masonry } from "./ui/masonry";
+
+const items = [
+  {
+    title: "Afterlife",
+    image: "afterlife.jpg"
+  },
+  {
+    title: "Alignment",
+    image: "alignment.jpg",
+  },
+  {
+    title: "Angler",
+    image: "angler.jpg"
+  },
+  {
+    title: "Borderline",
+    image: "borderline.jpg",
+  },
+  {
+    title: "Duality",
+    image: "duality.jpg",
+  },
+  {
+    title: "Flutter",
+    image: "flutter.jpg",
+  },
+  {
+    title: "Nebula",
+    image: "nebula.jpg",
+  },
+  {
+    title: "Storm",
+    image: "storm.jpg",
+  },
+];
 
 export default function Home() {
   return (
@@ -14,15 +49,7 @@ export default function Home() {
           <div className="size-full">
             <MobileMenu></MobileMenu>
             <div className="size-full p-2 bg-blue-200">
-              <Masonry>
-                {
-                  ["One", "Two", "Three", "Four", "Five", "Six"].map((item) => (
-                    <div key={item} className="h-80 w-40 debug">
-                      {item}
-                    </div>
-                  ))
-                }
-              </Masonry>
+              {/*<Masonry></Masonry>*/}
             </div>
             {/*<Image
               src={basePath("images/sketchbanner.jpg")}

@@ -1,16 +1,30 @@
 "use client";
-import useMasonry from "../utils/useMasonry"
 
-export const Masonry = ({ children }: {children: React.ReactNode}) => {
-  const container = useMasonry();
+export type MasonryItem = {
+  title: string,
+  image: string,
+};
 
+export const Masonry = (items: Ma) => {
   return (
     <>
-      <div
-        ref={container}
-        className="grid items-start gap-4 sm:grid-cols-3 md:gap-6"
-      >
-        {children}
+      <div className="columns-1 sm:columns-2 lg:columns-3">
+        {
+          items.map(({ title, image }) => (
+            <div key={title} className="w-full debug mb-4 break-inside-avoid">
+              <img
+                src={basePath(`images/${image}`)}
+                className="size-full"
+              />
+              {/*<Image
+                src={basePath(`images/${image}`)}
+                alt="Artist Robin Mosher"
+                height={300}
+                width={300}
+              />*/}
+            </div>
+          ))
+        }
       </div>
     </>
   )
