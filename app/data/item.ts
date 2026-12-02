@@ -1,7 +1,7 @@
 export type ArtItem = {
   title: string;
   coverImage: string;
-  tags: string[];
+  tags: Tag[];
   // slug: string;
   // description: string;
   // paragraphs: string[];
@@ -64,7 +64,8 @@ export type ItemTag = {
   name: string;
 }
 
-export const itemTags: Record<string, ItemTag> = {
+export type Tag = string;
+export const itemTags: Record<Tag, ItemTag> = {
   "digital-art": { name: "Digital" },
   "sketches": { name: "Sketches" },
 };

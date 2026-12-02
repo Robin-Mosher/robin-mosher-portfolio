@@ -4,7 +4,8 @@ import Sidebar from "./ui/sidebar";
 import MobileMenu from "./ui/mobile-menu";
 import Link from "next/link";
 import { Masonry } from "./ui/masonry";
-import artItems from "./data/item";
+import artItems, { itemTags } from "./data/item";
+import { TagBar } from "./ui/tagbar";
 // import { Masonry } from "./ui/masonry";
 
 
@@ -17,6 +18,7 @@ export default function Home() {
         <Sidebar></Sidebar>
           <div className="size-full">
             <MobileMenu></MobileMenu>
+            <TagBar tags={itemTags} />
             <div className="size-full p-2 bg-gray-200">
               <Masonry items={artItems}></Masonry>
             </div>
