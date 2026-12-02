@@ -69,7 +69,7 @@ export const itemTags: Record<string, ItemTag> = {
   "sketches": { name: "Sketches" },
 };
 
-export const itemSet = (keys: Iterable<string>) => {
+export const itemSet = (keys: Iterable<string>): Record<string, ArtItem> => {
   const set = new Set(keys);
   return Object.fromEntries(
     Object.entries(artItems)
