@@ -28,6 +28,12 @@ export const artItems: Record<string, ArtItem> = {
     tags: [],
     // slug: "",
   },
+  nebula: {
+    title: "Nebula",
+    coverImage: "nebula.jpg",
+    tags: [],
+    // slug: "",
+  },
   borderline: {
     title: "Borderline",
     coverImage: "borderline.jpg",
@@ -40,24 +46,79 @@ export const artItems: Record<string, ArtItem> = {
     tags: [],
     // slug: "",
   },
+  sketchbook01: {
+    title: "Storm",
+    coverImage: "sketchbook01.jpg",
+    tags: [],
+    // slug: "",
+  },
   flutter: {
     title: "Flutter",
     coverImage: "flutter.jpg",
     tags: [],
     // slug: "",
   },
-  nebula: {
-    title: "Nebula",
-    coverImage: "nebula.jpg",
-    tags: [],
-    // slug: "",
-  },
+
   storm: {
     title: "Storm",
     coverImage: "storm.jpg",
     tags: [],
     // slug: "",
   },
+  sketchbook02: {
+    title: "Storm",
+    coverImage: "sketchbook02.jpg",
+    tags: [],
+    // slug: "",
+  },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
+  // storm: {
+  //   title: "Storm",
+  //   coverImage: "storm.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
 };
 
 export type ItemTag = {
@@ -82,11 +143,7 @@ export const itemSet = (keys: Iterable<string>): Record<string, ArtItem> => {
 export const homeCarousel = itemSet([
   "borderline",
   "angler",
-  "afterlife",
-  "alignment",
-  "storm",
-  "nebula",
-  "flutter",
+
 ]);
 
 export default artItems;

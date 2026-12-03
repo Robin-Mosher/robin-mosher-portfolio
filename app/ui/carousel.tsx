@@ -1,7 +1,11 @@
 "use client"
 import Image from "next/image"
 import { useState } from "react"
-import { ItemImage } from "../data/data"
+
+type ItemImage = {
+  img: string,
+  alt: string,
+}
 
 type CarouselProps = {
   slides: ItemImage[],

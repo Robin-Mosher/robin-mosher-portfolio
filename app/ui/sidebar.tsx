@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { pages } from "../data/page";
+import { pages } from "../data/pageEntries";
 import { basePath } from "../utils";
 
 export default function Sidebar() {

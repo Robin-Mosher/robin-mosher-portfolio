@@ -1,20 +1,7 @@
 import Image from "next/image";
-import { Item, itemSet } from "../data/data";
 import Link from "next/link";
 import { basePath } from "../utils";
 
-export type FooterProps = {
-  products: Record<string, Item>;
-};
-
-export const footerProducts = itemSet([
-  "cosmic-oasis",
-  "rainbow-pride-cuff",
-  "rustic-breeze",
-  "faire-magic",
-  "midas-touch",
-  "eternal-current",
-]);
 // prettier-ignore
 export default function Footer() {
   return (
