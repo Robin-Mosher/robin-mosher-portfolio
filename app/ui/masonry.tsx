@@ -10,7 +10,7 @@ export type MasonryProps = {
 export const Masonry = (props: MasonryProps) => {
   return (
     <>
-      <div className="columns-1 sm:columns-2 lg:columns-3">
+      <div className="columns-1 sm:columns-2 lg:columns-4">
         {
           Object.entries(props.items).map((([key, item]) => (
             <div key={key} className="w-full mb-4 break-inside-avoid">
