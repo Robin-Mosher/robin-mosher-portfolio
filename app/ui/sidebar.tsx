@@ -7,7 +7,7 @@ import { basePath } from "../utils";
 
 export default function Sidebar() {
   return (
-    <div className="h-full hidden lg:flex flex-col p-8 gap-10 ">
+    <div className="h-full hidden lg:flex flex-col p-8 gap-10">
       {/* === Desktop Sidebar === */}
         <div className="w-50 ">
           <Image
@@ -22,9 +22,9 @@ export default function Sidebar() {
           <>
             {
               Object.entries(pages).map(([key, item]) => (
-                <div key={item.title} className="bg-white p-1">
+                <div key={item.title} className="p-1">
                   <a href={item.link}>
-                    <div className="text-black text-left text-md transition-all hover:bg-gray-50 hover:scale-105 hover:text-teal-400 p-1">{item.title}</div>
+                    <div className="text-black text-left text-md transition-all hover:scale-105 hover:bg-gray-50 hover:text-darkteal p-1">{item.title}</div>
                   </a>
                 </div>
               ))

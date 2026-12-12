@@ -2,29 +2,32 @@ import { basePath } from "../utils";
 import Image from "next/image";
 import Sidebar from "../ui/sidebar";
 import MobileMenu from "../ui/mobile-menu";
-import Header from "../ui/header";
+import Link from "next/link";
+import { Masonry } from "../ui/masonry";
+import artItems, { itemTags } from "../data/item";
+import { TagBar } from "../ui/tagbar";
 
 
-export default function Home() {
+export default function Flow() {
   return (
     <>
       <section className="size-full">
       <div className="size-full flex flex-row ">
-          <Sidebar></Sidebar>
-
-          <div className="flex flex-col">
-            <div>
-              <MobileMenu></MobileMenu>
+        <Sidebar></Sidebar>
+          <div className="size-full">
+            <MobileMenu></MobileMenu>
+            <TagBar tags={itemTags} />
+            <div className="size-full p-2 bg-gray-200">
+              <h1>Artwork</h1>
             </div>
-          <div className="bg-amber-200 w-full h-10">
-          </div>
           </div>
         </div>
       </section>
-    </>
-  );
-}
 
-function Divider() {
-  return <div className="mx-auto w-[80%] border-b border-secondary"></div>;
+
+
+
+
+    </>
+  )
 }

@@ -43,13 +43,13 @@ export const artItems: Record<string, ArtItem> = {
   split: {
     title: "Split",
     coverImage: "split.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   sketchbook01: {
     title: "Sketchbook01",
     coverImage: "sketchbook01.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   flutter: {
@@ -58,7 +58,6 @@ export const artItems: Record<string, ArtItem> = {
     tags: [],
     // slug: "",
   },
-
   serpent: {
     title: "serpent",
     coverImage: "serpent.jpg",
@@ -68,25 +67,19 @@ export const artItems: Record<string, ArtItem> = {
   sketchbook02: {
     title: "Sketchbook02",
     coverImage: "sketchbook02.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   seawitch: {
     title: "Seawitch",
     coverImage: "seawitch.jpg",
-    tags: [],
-    // slug: "",
-  },
-  bone_lamp: {
-    title: "Sketchbook03",
-    coverImage: "bone_lamp.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   drip: {
     title: "Drip",
     coverImage: "drip.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   eyescream: {
@@ -98,19 +91,19 @@ export const artItems: Record<string, ArtItem> = {
   unease: {
     title: "Unease",
     coverImage: "unease.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   eyestudy: {
     title: "Eye study",
     coverImage: "eyestudy.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   charcoal: {
     title: "charcoal",
     coverImage: "charcoal.jpg",
-    tags: [],
+    tags: ["sketchbook"],
     // slug: "",
   },
   eyerose: {
@@ -143,9 +136,87 @@ export const artItems: Record<string, ArtItem> = {
     tags: [],
     // slug: "",
   },
-  template: {
-    title: "template",
-    coverImage: "template.jpg",
+  beetle: {
+    title: "beetle",
+    coverImage: "beetle.jpg",
+    tags: [],
+    // slug: "",
+  },
+  bonelamp: {
+    title: "bonelamp",
+    coverImage: "bonelamp.jpg",
+    tags: [],
+    // slug: "",
+  },
+  facestudy1: {
+    title: "facestudy1",
+    coverImage: "facestudy1.jpg",
+    tags: [],
+    // slug: "",
+  },
+  marble: {
+    title: "marble",
+    coverImage: "marble.jpg",
+    tags: [],
+    // slug: "",
+  },
+  numb: {
+    title: "numb",
+    coverImage: "numb.jpg",
+    tags: [],
+    // slug: "",
+  },
+  paradise: {
+    title: "paradise",
+    coverImage: "paradise.jpg",
+    tags: [],
+    // slug: "",
+  },
+  sketchbook03: {
+    title: "sketchbook03",
+    coverImage: "sketchbook03.jpg",
+    tags: ["sketchbook"],
+    // slug: "",
+  },
+  storm: {
+    title: "storm",
+    coverImage: "storm.jpg",
+    tags: [],
+    // slug: "",
+  },
+  sunburst: {
+    title: "sunburst",
+    coverImage: "sunburst.jpg",
+    tags: [],
+    // slug: "",
+  },
+  blubs: {
+    title: "blubs",
+    coverImage: "blubs.jpg",
+    tags: [],
+    // slug: "",
+  },
+  anguish: {
+    title: "anguish",
+    coverImage: "anguish.jpg",
+    tags: ["sketchbook"],
+    // slug: "",
+  },
+  glitch: {
+    title: "glitch",
+    coverImage: "glitch.jpg",
+    tags: [],
+    // slug: "",
+  },
+  globe: {
+    title: "globe",
+    coverImage: "globe.jpg",
+    tags: ["sketchbook"],
+    // slug: "",
+  },
+  see: {
+    title: "see",
+    coverImage: "see.jpg",
     tags: [],
     // slug: "",
   },
@@ -157,8 +228,8 @@ export type ItemTag = {
 
 export type Tag = string;
 export const itemTags: Record<Tag, ItemTag> = {
-  "digital-art": { name: "Digital" },
-  "sketches": { name: "Sketches" },
+  "digital": { name: "Digital" },
+  "sketchbook": { name: "Sketchbook" },
 };
 
 export const itemSet = (keys: Iterable<string>): Record<string, ArtItem> => {
