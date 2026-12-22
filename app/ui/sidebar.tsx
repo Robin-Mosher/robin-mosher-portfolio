@@ -24,7 +24,9 @@ export default function Sidebar() {
               Object.entries(pages).map(([key, item]) => (
                 <div key={item.title} className="p-1">
                   <a href={item.link}>
-                    <div className="text-black text-left text-md transition-all hover:scale-105 hover:bg-gray-50 hover:text-darkteal p-1">{item.title}</div>
+                    <div className="bg-darkteal hover:bg-gray-200 rounded-xl p-1 hover:scale-105 transition-all">
+                      <div className="text-white text-center text-md transition-all hover:text-darkteal">{item.title}</div>
+                    </div>
                   </a>
                 </div>
               ))

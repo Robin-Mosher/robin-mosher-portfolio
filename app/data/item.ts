@@ -10,15 +10,51 @@ export type ArtItem = {
 };
 
 export const artItems: Record<string, ArtItem> = {
-  afterlife: {
-    title: "Afterlife",
-    coverImage: "afterlife.jpg",
-    tags: [],
-    // slug: "",
-  },
+  // afterlife: {
+  //   title: "Afterlife",
+  //   coverImage: "afterlife.jpg",
+  //   tags: [],
+  //   // slug: "",
+  // },
   alignment: {
     title: "Alignment",
     coverImage: "alignment.jpg",
+    tags: [],
+    // slug: "",
+  },
+  studio: {
+    title: "Studio",
+    coverImage: "studio.jpg",
+    tags: [],
+    // slug: "",
+  },
+  sketchbook03: {
+    title: "sketchbook03",
+    coverImage: "sketchbook03.jpg",
+    tags: [],
+    // slug: "",
+  },
+  splash: {
+    title: "splash",
+    coverImage: "splash.jpg",
+    tags: [],
+    // slug: "",
+  },
+  sight: {
+    title: "sight",
+    coverImage: "sight.jpg",
+    tags: [],
+    // slug: "",
+  },
+  neon: {
+    title: "neon",
+    coverImage: "neon.jpg",
+    tags: [],
+    // slug: "",
+  },
+  blubs: {
+    title: "blubs",
+    coverImage: "blubs.jpg",
     tags: [],
     // slug: "",
   },
@@ -157,19 +193,19 @@ export const artItems: Record<string, ArtItem> = {
   marble: {
     title: "marble",
     coverImage: "marble.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   numb: {
     title: "numb",
     coverImage: "numb.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   paradise: {
     title: "paradise",
     coverImage: "paradise.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   sketchbook03: {
@@ -181,13 +217,13 @@ export const artItems: Record<string, ArtItem> = {
   storm: {
     title: "storm",
     coverImage: "storm.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   sunburst: {
     title: "sunburst",
     coverImage: "sunburst.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   blubs: {
@@ -205,7 +241,7 @@ export const artItems: Record<string, ArtItem> = {
   glitch: {
     title: "glitch",
     coverImage: "glitch.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
   globe: {
@@ -217,7 +253,7 @@ export const artItems: Record<string, ArtItem> = {
   see: {
     title: "see",
     coverImage: "see.jpg",
-    tags: [],
+    tags: ["Digital"],
     // slug: "",
   },
 };

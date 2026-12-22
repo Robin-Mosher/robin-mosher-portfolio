@@ -18,17 +18,20 @@ export default function Home() {
         <Sidebar></Sidebar>
           <div className="size-full">
             <MobileMenu></MobileMenu>
-            <TagBar tags={itemTags} />
-            <div className="size-full p-2 bg-gray-200">
-              <Masonry items={artItems}></Masonry>
-            </div>
-            {/*<Image
+            {/*<TagBar tags={itemTags} />*/}
+            <div className="bg-gray-200 p-2 ">
+            <Image
               src={basePath("images/sketchbanner.jpg")}
               alt="Sketch Banner"
               height={200}
               width={200}
-              className="size-full object-cover"
-            />*/}
+              className="w-full h-auto rounded-lg object-cover"
+              />
+            </div>
+            <div className="w-full p-2 bg-gray-200">
+              <Masonry items={artItems}></Masonry>
+            </div>
+
           </div>
         </div>
       </section>
