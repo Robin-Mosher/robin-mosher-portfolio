@@ -21,7 +21,7 @@ export default function Flow() {
               <div className="flex flex-col md:flex-row mx-10 p-2 gap-4">
                   <iframe
                     className="aspect-video h-auto w-full rounded-lg"
-                    src="https://www.youtube.com/embed/HwMAi7qfUxg"
+                    src="https://www.youtube.com/embed/gn4eaNw-wkI"
                     title="Mandolin Orange - Wildfire"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     loading="lazy"
