@@ -19,25 +19,31 @@ export default function Home() {
           <div className="size-full">
             <MobileMenu></MobileMenu>
             <div className="size-full py-2 px-10 md:py-10 md:px-20 bg-gray-200 transition-all">
-              <div className="bg-gray-100 h-70">
-                <div className="p-4">
-                <h1 className="text-2xl">
-                  About Me
+              <div className="bg-gray-100 h-auto">
+                <div className="p-8">
+                <h1 className="text-2xl py-2">
+                  About
                 </h1>
-                <p>
-                  Some things about me
-                </p>
+                <p className="">
+                  Robin is a multi-disciplinary artist, performer, and craftsman.                 </p>
                 </div>
 
-                <div className="p-4">
-                <h1 className="text-2xl">
+                <div className="p-8">
+                <h1 className="text-2xl py-2">
                   Experience
                 </h1>
                 <h2 className="text-xl">
-                  Job Title and Details
-                </h2>
+                  Secret Dreams Music Festival 2025-2026
+                  </h2>
+
+                  <p className="">
+                    Build Crew | Art Deco
+                    </p>
+                <p className="">
+                    Build immersive art installations
+                  </p>
                 <p>
-                  Things about the experience
+                    Build immersive art installations
                 </p>
                 </div>
               </div>

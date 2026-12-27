@@ -14,10 +14,10 @@ export const pages: Record<string, PageItem> = {
   //   title: "Build",
   //   link: basePath("build"),
   // },
-  // "performing": {
-  //   title: "Performing",
-  //   link: basePath("performing"),
-  // },
+  "performing": {
+    title: "Performing",
+    link: basePath("performing"),
+  },
   "resume": {
     title: "Resume",
     link: basePath("resume"),

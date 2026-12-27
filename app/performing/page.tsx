@@ -16,9 +16,9 @@ export default function Flow() {
             <MobileMenu></MobileMenu>
 
             <div className="w-full h-auto p-2 bg-gray-200">
-              <h1>Flow and Performing Arts</h1>
+              <h1 className="text-center pt-8">Flow and Performing Arts</h1>
 
-              <div className="flex flex-col md:flex-row mx-10 p-2 gap-4">
+              {/*<div className="flex flex-col md:flex-row mx-10 p-2 gap-4">
                   <iframe
                     className="aspect-video h-auto w-full rounded-lg"
                     src="https://www.youtube.com/embed/gn4eaNw-wkI"
@@ -35,12 +35,12 @@ export default function Flow() {
                     loading="lazy"
                   >
                     </iframe>
-              </div>
+              </div>*/}
 
-              <div className="mx-10 p-2 ">
+              <div className="mx-10 py-4">
                 <iframe
                   className="aspect-video h-auto w-full rounded-lg"
-                  src="https://www.youtube.com/embed/AFrxPpNcmMA"
+                  src="https://www.youtube.com/embed/gn4eaNw-wkI"
                   title="Mandolin Orange - Wildfire"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   loading="lazy"

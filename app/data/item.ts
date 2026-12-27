@@ -76,12 +76,6 @@ export const artItems: Record<string, ArtItem> = {
     tags: [],
     // slug: "",
   },
-  split: {
-    title: "Split",
-    coverImage: "split.jpg",
-    tags: ["sketchbook"],
-    // slug: "",
-  },
   sketchbook01: {
     title: "Sketchbook01",
     coverImage: "sketchbook01.jpg",
@@ -208,7 +202,7 @@ export const artItems: Record<string, ArtItem> = {
     tags: ["Digital"],
     // slug: "",
   },
-  sketchbook03: {
+  sketchbook04: {
     title: "sketchbook03",
     coverImage: "sketchbook03.jpg",
     tags: ["sketchbook"],
@@ -226,7 +220,7 @@ export const artItems: Record<string, ArtItem> = {
     tags: ["Digital"],
     // slug: "",
   },
-  blubs: {
+  blbs: {
     title: "blubs",
     coverImage: "blubs.jpg",
     tags: [],
